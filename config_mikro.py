@@ -1,5 +1,0 @@
-print("my name is azoz ")
-print("my age is 24")
-a= print("iwant to go from here ")
-with open (r"C:\Users\HAMMAM\configure_mikro\output.py","w") as f : print("aozo",file=f)
-open(r"C:\Users\HAMMAM\configure_mikro\output.py")
